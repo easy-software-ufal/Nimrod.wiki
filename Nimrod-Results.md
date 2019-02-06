@@ -2,7 +2,11 @@
 ### Published at: X 
 ### Authors: 
 
-* Overview
+***
+
+
+
+* **Overview**
 Mutation testing is a technique to evaluate the quality of a test suite. 
 It has attracted a lot of interest because of its reputation as a powerful adequacy criterion for test suites and for its ability to guide the test case generation.
 However, the presence of equivalent mutants increases costs, hindering its usage in industry. 
@@ -22,6 +26,6 @@ It has reached more than 92% in five of the eight subjects studied.
 Close to 80% in two subjects studied and in only one subject the performance was below 50%.
 We believe that our technique is an effective and practical technique to suggest equivalent mutants.
 
-* Results
+* **Results**
 
 * * Subjects
