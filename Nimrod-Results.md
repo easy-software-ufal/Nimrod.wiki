@@ -46,8 +46,25 @@ This is a step-by-step to replicate this study (in a Linux/Ubuntu environment).
     $ sudo apt install virtualbox
     $ sudo apt install vagrant
 
-  2. Bla
+  2. Create a directory and start vagrant 
 
-  3. Bla
+    $ mkdir <path>/nimrod-experiment
+    $ cd <path>/nimrod-experiment
+    $ vagrant init ubuntu/bionic64
 
-  4. Bla 
+  3. Download the bootstrap script 
+
+    $ wget <URL>
+
+  4. Change the Vagrant file to identy (and execute) the bootstrap script  
+
+    Vagrant.configure("2") do |config|
+      config.vm.box = "ubuntu/bionic64"
+      config.vm.provision :shell, path: "bootstrap.sh"
+    end
+
+  5. Execute the new VM and wait (a few minutes).    
+
+  6. Check the results available at:
+
+    $ cat results/...
